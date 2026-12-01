@@ -6476,9 +6476,9 @@
     "AI": 1
    }
   },
-  "excerpt": "Nov 25, 2026\n 04:15 p.m.\n ET\n Social Affairs, Science and Technology \n Examine and report on matters related to the impact of artificial intelligence in Canada \n Witnesses \n Ajay Agrawal, Professor, University of Toronto\n As an Individual \n Lily Chang, Secretary-Treasurer\n Canadian Labour Congress \n Wendy Cukier, Professor and founder, Diversity Institute, Toronto Metropolitan University\n As an Individual \n Elizabeth Kwan, Director, Social and Economic Policy Department\n Canadian Labour Congress \n George Lafond, Member, Indigenous AI Advisory Circle\n As an Individual \n Charlotte-Anne Malischewski, Chief Commissioner\n Canadian Human Rights Commission \n Tabatha Tranquilla, Director, Policy, Re…",
+  "excerpt": "Nov 25, 2026\n 04:14 p.m.\n ET\n Social Affairs, Science and Technology \n Examine and report on matters related to the impact of artificial intelligence in Canada \n Witnesses \n Ajay Agrawal, Professor, University of Toronto\n As an Individual \n Lily Chang, Secretary-Treasurer\n Canadian Labour Congress \n Wendy Cukier, Professor and founder, Diversity Institute, Toronto Metropolitan University\n As an Individual \n Elizabeth Kwan, Director, Social and Economic Policy Department\n Canadian Labour Congress \n George Lafond, Member, Indigenous AI Advisory Circle\n As an Individual \n Charlotte-Anne Malischewski, Chief Commissioner\n Canadian Human Rights Commission \n Tabatha Tranquilla, Director, Policy, Re…",
   "committee": "Social Affairs, Science and Technology",
-  "upcoming": true,
+  "upcoming": false,
   "first_seen": "2026-11-24"
  },
  "sen-notice:710604": {
@@ -6496,9 +6496,1210 @@
     "AI": 1
    }
   },
-  "excerpt": "Nov 26, 2026\n 10:30 a.m.\n ET\n * \n Social Affairs, Science and Technology \n Examine and report on matters related to the impact of artificial intelligence in Canada \n Witnesses \n Valerio De Stefano, Canada Research Chair in Innovation, Law and Society, Osgoode Hall Law School, York University\n As an Individual \n Karen Hughes, Professor, University of Alberta\n As an Individual \n Lyse Langlois, Director General, International Observatory on the Societal Impacts of AI and Digital Technologies\n As an Individual \n Bill C-222, An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child) \n Witnesses \n The Honourable Terry Beech, P.C., M.P.\n As an Individual \n The Honour…",
+  "excerpt": "Nov 26, 2026\n 10:35 a.m.\n ET\n * \n Social Affairs, Science and Technology \n Examine and report on matters related to the impact of artificial intelligence in Canada \n Witnesses \n Valerio De Stefano, Canada Research Chair in Innovation, Law and Society, Osgoode Hall Law School, York University\n As an Individual \n Karen Hughes, Professor, University of Alberta\n As an Individual \n Lyse Langlois, Director General\n International Observatory on the Societal Impacts of AI and Digital Technologies \n Bill C-222, An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child) \n Witnesses \n The Honourable Terry Beech, P.C., M.P., sponsor of the bill\n As an Individual \n The Hon…",
   "committee": "Social Affairs, Science and Technology",
-  "upcoming": true,
+  "upcoming": false,
   "first_seen": "2026-11-24"
+ },
+ "house:/debates/2026/11/30/Government OrdersProtecting Privacy and Consumer Data Act": {
+  "id": "house:/debates/2026/11/30/Government OrdersProtecting Privacy and Consumer Data Act",
+  "source": "House debates",
+  "date": "2026-12-01",
+  "title": "Government Orders — Protecting Privacy and Consumer Data Act",
+  "url": "https://openparliament.ca/debates/2026/11/30/evan-solomon-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 7,
+    "AI": 10,
+    "deepfake": 6,
+    "automated decision-making": 2,
+    "algorithmic": 16
+   }
+  },
+  "excerpt": "…dy struggle to afford.\n She is proposing that, depending on the goods, particularly essential items, we should not cut corners and should ensure that algorithmic surveillance pricing is prohibited, if not permanently, then at least on a temporary basis.\n The fact is that we are behind the curve. Whatever our intentions may be when it comes to regulation, we are way behind.\n The Competition Bureau tells us that algorithmic pricing, with the help of artificial intelligence, can lead to algorithmic collusion. How, then, can we counter this, if not by taking the time to develop systems that would counter these algorithms?\n That is a far cry from supply and demand and fair prices.\n In the same ar…",
+  "speakers": [
+   "Blaine Calkins (Ponoka—Didsbury, CPC)",
+   "Guillaume Deschênes-Thériault (Madawaska—Restigouche, Lib.)",
+   "Hon. Evan Solomon",
+   "Hon. Evan Solomon (Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario, Lib.)",
+   "Leslie Church (Parliamentary Secretary to the Secretaries of State for Labour, for Seniors, and for Children and Youth, and to the Minister of Jobs and Families (Persons with Disabilities), Lib.)",
+   "Leslyn Lewis",
+   "Leslyn Lewis (Haldimand—Norfolk, CPC)",
+   "Luc Thériault"
+  ],
+  "n_speeches": 14,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Government OrdersBuilding Canada Strong Act": {
+  "id": "house:/debates/2026/11/30/Government OrdersBuilding Canada Strong Act",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Government Orders — Building Canada Strong Act",
+  "url": "https://openparliament.ca/debates/2026/11/30/frank-caputo-5/",
+  "topics": [
+   "ai",
+   "trades"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 1
+   },
+   "trades": {
+    "skilled trades": 1,
+    "tradespeople": 1
+   }
+  },
+  "excerpt": "…us bill while shutting down debate.\n When I return home to Windsor—Tecumseh—Lakeshore this weekend, I will look the workers, the letter carriers, the skilled tradespeople, the rail and port workers and the union members in the eye and tell them that their voices were heard in Canada's Parliament and that I stood up for their right to free, collective bargaining. They are not asking for special treatment. They are asking for fairness. They are asking for a government that respects the charter, keeps the threshold for intervention strictly limited to genuine threats to public health and safety, and lets employers and workers negotiate fair deals at the table where they belong.\n For those reaso…",
+  "speakers": [
+   "Frank Caputo",
+   "Kathy Borrelli (Windsor—Tecumseh—Lakeshore, CPC)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Routine ProceedingsCommittees of the House": {
+  "id": "house:/debates/2026/11/30/Routine ProceedingsCommittees of the House",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Routine Proceedings — Committees of the House",
+  "url": "https://openparliament.ca/debates/2026/11/30/michelle-rempel-1/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "skilled trades": 1,
+    "apprenticeship": 1
+   }
+  },
+  "excerpt": "…o Bill C-3 and Bill C-12 , improving data sharing between StatsCan and IRCC, abolishing the temporary foreign worker program and empowering youth and apprenticeship training. The report places an emphasis on urging the government to do better for Canadians and newcomers alike and to reform the immigration system to ensure fairness for all.\nParm Bains (Richmond East—Steveston, Lib.): Mr. Speaker, I have the honour to present, in both official languages, the 14th report of the Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities, in relation to Bill C-266 , an act to establish a national framework respecting skilled trades and labour…",
+  "speakers": [
+   "Hon. Michelle Rempel Garner (Calgary Nose Hill, CPC)",
+   "Parm Bains (Richmond East—Steveston, Lib.)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Government OrdersPrivilege": {
+  "id": "house:/debates/2026/11/30/Government OrdersPrivilege",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Government Orders — Privilege",
+  "url": "https://openparliament.ca/debates/2026/11/30/christine-normandin-4/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "Carpenter": 2
+   }
+  },
+  "excerpt": "…It is entirely appropriate, necessary even, for members to visit the area to hear directly from the people they represent. That is how he met Maureen Carpenter, who was a nurse on the day of the tragedy and heroically attempted to treat and save the victims of the fire with limited resources. Her actions that evening should be commended and never forgotten.\n In this case, according to the question of privilege raised in the House, it appears that Maureen Carpenter now faces serious professional consequences as a result of her conversation with the member for Battle River—Crowfoot. Her employer, Calian Health, a federal government contractor, may take disciplinary measures against her or not…",
+  "speakers": [
+   "Christine Normandin (Saint-Jean, BQ)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Oral QuestionsPublic Safety": {
+  "id": "house:/debates/2026/11/30/Oral QuestionsPublic Safety",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Oral Questions — Public Safety",
+  "url": "https://openparliament.ca/debates/2026/11/30/sean-fraser-2/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 1,
+    "deepfakes": 1
+   }
+  },
+  "excerpt": "…ions, stronger sentences for home invasions, tighter bail and sentencing for car thefts, coercive control, femicide and sharing intimate images using AI deepfakes.\n Every single time we have put measures forward, they have been based on the advice of police, provincial governments and victims. Not once has a single Conservative member of Parliament stood in their defence when they had a chance.…",
+  "speakers": [
+   "Hon. Sean Fraser (Minister of Justice and Attorney General of Canada and Minister responsible for the Atlantic Canada Opportunities Agency, Lib.)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Oral QuestionsPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/30/Oral QuestionsPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Oral Questions — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/30/melissa-lantsman-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 3
+   }
+  },
+  "excerpt": "…he more remarkable the coincidences become. Let us go through them.\n On April 8, the member for Sarnia—Lambton—Bkejwanong crossed the floor while the AI minister dangled federal funding. On May 12, in walks the minister's brother to lobby her. On October 8, her riding gets paid by his ministry. On November 19, the AI minister's brother gets paid $2.2 million of taxpayer money. First comes the floor crossing, then the lobbying, then the riding funding and then the multi-million-dollar payout.\n The AI minister says he knows nothing about it, but does he think Canadians are really that stupid?…",
+  "speakers": [
+   "Melissa Lantsman (Thornhill, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/30/Private Members' BusinessNational Strategy on Housing for Young Canadians Act": {
+  "id": "house:/debates/2026/11/30/Private Members' BusinessNational Strategy on Housing for Young Canadians Act",
+  "source": "House debates",
+  "date": "2026-11-30",
+  "title": "Private Members' Business — National Strategy on Housing for Young Canadians Act",
+  "url": "https://openparliament.ca/debates/2026/11/30/connie-cody-1/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "tradespeople": 1
+   }
+  },
+  "excerpt": "…ormation about why housing has become unaffordable. The obstacles facing first-time buyers have been discussed for years by municipalities, builders, tradespeople, housing experts and families trying to buy their first home. Approvals take too long. Restrictive zoning limits what can be built. Development charges continue to add costs. Construction remains expensive and rent consumes so much income that many young adults struggle to put money aside for a down payment. Housing construction has not kept pace with demand. \n That is why so many young people become frustrated when they hear another proposal for another strategy, another study or another report. They have already watched years of…",
+  "speakers": [
+   "Connie Cody (Cambridge, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/27/Government OrdersBuilding Canada Strong Act": {
+  "id": "house:/debates/2026/11/27/Government OrdersBuilding Canada Strong Act",
+  "source": "House debates",
+  "date": "2026-11-27",
+  "title": "Government Orders — Building Canada Strong Act",
+  "url": "https://openparliament.ca/debates/2026/11/27/heather-mcpherson-3/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "skilled trades": 1,
+    "apprenticeships": 1
+   }
+  },
+  "excerpt": "…adian workers, Canadian manufacturers and Canadian communities. We want binding buy Canadian requirements. We want project labour agreements. We want apprenticeships and skilled trades training. We want good, family-sustaining, unionized jobs that will be there long after construction is finished. We want to process our resources here, manufacture here, capture the economic benefits here in our country.\n If we are going to spend billions of taxpayer dollars on nation-building projects, those projects damn well better build this nation, not simply enrich multinational corporations and foreign shareholders. As New Democrats, we do not accept that achieving those things requires sacrificing eve…",
+  "speakers": [
+   "Heather McPherson (Edmonton Strathcona, NDP)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/27/Oral QuestionsPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/27/Oral QuestionsPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-27",
+  "title": "Oral Questions — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/27/stephanie-kusie-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 2
+   }
+  },
+  "excerpt": "…s are participating in one of their favourite pastimes, rewarding their friends and insiders with taxpayer dollars, this time $1.6 billion for Cohere AI. Liberal friend Dominic Barton invested millions in Cohere early on. Liberal donor Patrick Pichette, who sat on Cohere's board, has been appointed president of Shared Services Canada by the Prime Minister and Dominic Barton has been appointed chair of Invest in Canada. While Canadians line up at food banks, Liberal friends get cheques. \n Why is it that every time the Prime Minister spends, a Liberal insider profits?\nTaleeb Noormohamed (Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, Lib.): Mr. Speak…",
+  "speakers": [
+   "Stephanie Kusie (Calgary Midnapore, CPC)",
+   "Taleeb Noormohamed (Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, Lib.)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/27/Statements by MembersPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/27/Statements by MembersPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-27",
+  "title": "Statements by Members — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/27/dane-lloyd-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 2
+   }
+  },
+  "excerpt": "…It is great when one's friend, the Prime Minister, can save the day with taxpayer funds. \n There was $1.6 billion for Cohere, a multi-billion-dollar AI giant with close ties to Liberal appointees and insiders. \n There was the $2.2 million in sole-sourced taxpayer funds for Ecostrat, which happens to be owned by the Minister of Artificial Intelligence 's brother. \n If any of these companies could compete, they should have faced a competitive process or raised funds from the private sector, but they cannot, so they rely on their friends like the Prime Minister to bail them out with taxpayer funds, with no return for taxpayers. \n Why are Canadians being stuck with the bill?\nShannon Stubbs (Lak…",
+  "speakers": [
+   "Dane Lloyd (Parkland, CPC)",
+   "Shannon Stubbs (Lakeland, CPC)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Adjournment ProceedingsArtificial Intelligence": {
+  "id": "house:/debates/2026/11/26/Adjournment ProceedingsArtificial Intelligence",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Adjournment Proceedings — Artificial Intelligence",
+  "url": "https://openparliament.ca/debates/2026/11/26/heather-mcpherson-2/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 2,
+    "data centre": 11
+   }
+  },
+  "excerpt": "…ple of Sturgeon county deserve to know that their rights will be protected.\n Here is something even more shocking, which I learned just recently: The data centre is going to be built by PCL and other construction companies that often use CLAC and other company unions to do their building. We do not even have the guarantee that these massive data centres, which will increase the cost of electricity for Canadians and will use the fresh water that Albertans so rightly are dependent on and concerned about, are not even going to use good unionized labour to build these data centres.\nTaleeb Noormohamed (Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, Lib.…",
+  "speakers": [
+   "Heather McPherson",
+   "Heather McPherson (Edmonton Strathcona, NDP)",
+   "Taleeb Noormohamed (Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, Lib.)"
+  ],
+  "n_speeches": 3,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Adjournment ProceedingsEthics": {
+  "id": "house:/debates/2026/11/26/Adjournment ProceedingsEthics",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Adjournment Proceedings — Ethics",
+  "url": "https://openparliament.ca/debates/2026/11/26/michael-cooper-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1
+   }
+  },
+  "excerpt": "…million in tax dollars that was handed to a company whose CEO just happens to be the brother of one of the Prime Minister 's besties, the Minister of Artificial Intelligence . \n Then there was $1.6 billion in tax dollars funnelled to Cohere, another company with close ties to the Prime Minister . \n On and on it goes, the conflict, the corruption and the self-dealing.\n To top it off, we have the most conflicted Prime Minister in Canadian history who is hiding potential conflicts of interest from Canadians. He and his personal department, the PCO, are refusing to turn over records to the ethics committee regarding the administration of his so-called ethics screen. More specifically, he is refu…",
+  "speakers": [
+   "Michael Cooper (St. Albert—Sturgeon River, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Government OrdersBudget 2025 Implementation Act, No. 2": {
+  "id": "house:/debates/2026/11/26/Government OrdersBudget 2025 Implementation Act, No. 2",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Government Orders — Budget 2025 Implementation Act, No. 2",
+  "url": "https://openparliament.ca/debates/2026/11/26/kevin-lamoureux-9/",
+  "topics": [
+   "ai",
+   "trades"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 3,
+    "AI": 4
+   },
+   "trades": {
+    "skilled trades": 6,
+    "tradespeople": 1,
+    "apprenticeship": 10,
+    "Red Seal": 1,
+    "union training and innovation program": 1,
+    "welders": 2
+   }
+  },
+  "excerpt": "…In fact, people who have completed their certification since April 1, 2025, can now apply online. The portal is open for applications for the $5,000 apprenticeship completion bonus.\n I am also thinking of the financial incentives for employers. When apprentices are in training, they have to complete a certain number of hours of on-the-job training. This practical component is essential to proper learning. Employers are happy to take on apprentices, but doing so creates extra work. In recognition of that, we will be offering financial incentives of up to $10,000 for employers who hire first-year apprentices. \n I am also thinking of the internship programs that we are putting in place for you…",
+  "speakers": [
+   "Guillaume Deschênes-Thériault (Madawaska—Restigouche, Lib.)",
+   "Hon. Jean-Yves Duclos (Québec Centre, Lib.)",
+   "Hon. Kevin Lamoureux",
+   "John Brassard",
+   "Scott Aitchison (Parry Sound—Muskoka, CPC)",
+   "The Deputy Speaker"
+  ],
+  "n_speeches": 6,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Oral QuestionsPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/26/Oral QuestionsPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Oral Questions — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/26/jill-mcknight-1/",
+  "topics": [
+   "ai",
+   "trades"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 3,
+    "AI": 6
+   },
+   "trades": {
+    "skilled trades": 1
+   }
+  },
+  "excerpt": "…lose to realize that Canadians want to back Canadian champions. That is exactly what the government is doing.\n Cohere is a global leader in building AI technology. It is investing $1.7 billion to create jobs in this country: 1,000 jobs of high-skilled workers in this country working to build a world-class AI company that Canadians can be proud of and which Canadians own a part of.\nJason Groleau (Beauce, CPC): Mr. Speaker, if my colleague wants to protect farmers, he should cancel the project.\n Here is another one: Following the $2.3‑billion contract awarded to Telesat—I am repeating myself—a company led by the Prime Minister 's buddy, the Liberals are awarding another $2.2‑million AI contra…",
+  "speakers": [
+   "Andrew Lawton (Elgin—St. Thomas—London South, CPC)",
+   "Hon. Jill McKnight (Minister of Veterans Affairs and Associate Minister of National Defence, Lib.)",
+   "Hon. John Zerucelli (Secretary of State (Labour), Lib.)",
+   "Jason Groleau (Beauce, CPC)",
+   "Taleeb Noormohamed (Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, Lib.)"
+  ],
+  "n_speeches": 6,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Oral QuestionsThe Environment": {
+  "id": "house:/debates/2026/11/26/Oral QuestionsThe Environment",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Oral Questions — The Environment",
+  "url": "https://openparliament.ca/debates/2026/11/26/gabriel-ste-marie-2/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "data centre": 1
+   }
+  },
+  "excerpt": "…lly heavily inspired by Donald Trump. Today's Toronto Star notes that Bill C-39 bears a striking resemblance to Donald Trump's bill to fast-track his data centre projects. It includes the same circumvention of environmental laws, the same time limits on assessments, the same weakening of water protection and endangered species laws, and the same affronts to indigenous peoples.\n Does the Prime Minister remember that he is supposed to be fighting Donald Trump, not copying him?…",
+  "speakers": [
+   "Gabriel Ste-Marie (Joliette—Manawan, BQ)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/26/Statements by MembersPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/26/Statements by MembersPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-26",
+  "title": "Statements by Members — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/26/cheryl-gallant-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 1,
+    "AI": 2
+   }
+  },
+  "excerpt": "…rs? \n Ecostrat is another company that received a $2.2-million contract from the government. The CEO of that company happens to be the brother of the artificial intelligence minister .\n Cohere AI received over $1 billion of taxpayer money. That is another company with many investors with close ties to the Liberal Party. \n As well, the Prime Minister appointed Dominic Barton to lead Invest in Canada, despite his company's record of supercharging the opioid crisis and violating procurement rules. \n At a time when millions of Canadians are lining up at food banks, the Liberals continue lining the pockets of well-connected insiders. At a minimum, Canadians deserve answers on each of these decisi…",
+  "speakers": [
+   "Cheryl Gallant (Algonquin—Renfrew—Pembroke, CPC)",
+   "Eric Melillo (Kenora—Kiiwetinoong, CPC)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Adjournment ProceedingsThe Economy": {
+  "id": "house:/debates/2026/11/25/Adjournment ProceedingsThe Economy",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Adjournment Proceedings — The Economy",
+  "url": "https://openparliament.ca/debates/2026/11/25/ryan-turnbull-5/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "apprentice": 1
+   }
+  },
+  "excerpt": "…ore fair, to provide better access to people and to simplify the process. There are hundreds of thousands of trade workers who will have access to an apprentice tool deduction. There are changes to the disability tax credit system to make it easier for people to access that. There is much, much more that I could highlight. There is a lot for small businesses and for sole proprietors as well.…",
+  "speakers": [
+   "Ryan Turnbull"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Government OrdersCanadian Space Launch Act": {
+  "id": "house:/debates/2026/11/25/Government OrdersCanadian Space Launch Act",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Government Orders — Canadian Space Launch Act",
+  "url": "https://openparliament.ca/debates/2026/11/25/stephane-lauzon-1/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "skilled trades": 1
+   }
+  },
+  "excerpt": "…telecommunications, earth observation and advanced research. It would create well-paying jobs in engineering, manufacturing, software development and skilled trades. After having served on the Standing Committee on Science and Research, I am confident that launch capability is an important addition to this committee as well as to the Standing Committee on Transport, Infrastructure and Communities, on which I now serve.\n It will attract investment and help build innovation ecosystems here at home. Without naming names, it sends a message to our partners and the rest of the world that we mean business. Let us be clear: Satellites are not some abstract technology. They are deeply integrated int…",
+  "speakers": [
+   "Stéphane Lauzon (Argenteuil—Papineau—Des Collines, Lib.)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Routine ProceedingsInternational Day for the Elimination of Violence against Women": {
+  "id": "house:/debates/2026/11/25/Routine ProceedingsInternational Day for the Elimination of Violence against Women",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Routine Proceedings — International Day for the Elimination of Violence against Women",
+  "url": "https://openparliament.ca/debates/2026/11/25/rechie-valdez-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "deepfakes": 3
+   }
+  },
+  "excerpt": "…vironment that is new to you. Things like bullying on social media, the sharing of intimate images without consent, harassment in digital spaces, and deepfakes are all new to us. Violence against women is taking new forms. Women who work in the public sphere are increasingly becoming the target of humiliating and degrading deepfakes.\n Domestic violence remains a scourge. You know that some women are not safe in their own homes. You know how unfair that is. Coercive control, degrading acts of domination, constant monitoring of communications, humiliation and financial control all still exist in 2026, and it is still more dangerous for a woman to walk down the street at night or go out to a ba…",
+  "speakers": [
+   "Andréanne Larouche (Shefford, BQ)",
+   "Hon. Rechie Valdez (Minister of Women and Gender Equality and Secretary of State (Small Business and Tourism), Lib.)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Routine ProceedingsCommittees of the House": {
+  "id": "house:/debates/2026/11/25/Routine ProceedingsCommittees of the House",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Routine Proceedings — Committees of the House",
+  "url": "https://openparliament.ca/debates/2026/11/25/ben-carr-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1
+   }
+  },
+  "excerpt": "…. Speaker, I have the honour to present, in both official languages, the ninth report of the Standing Committee on Industry and Technology, entitled “Artificial Intelligence: Harnessing the Potential, Governing the Risks.” Pursuant to Standing Order 109, the committee requests that the government table a comprehensive response to this report.…",
+  "speakers": [
+   "Ben Carr (Winnipeg South Centre, Lib.)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Oral QuestionsPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/25/Oral QuestionsPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Oral Questions — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/25/eric-lefebvre-2/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 2
+   }
+  },
+  "excerpt": "Eric Lefebvre (Richmond—Arthabaska—des-Sources, CPC): Mr. Speaker, the CEO of Ecostrat is the Minister of Artificial Intelligence and Digital Innovation 's brother. He just got $2.2 million from the government for his project.\n The CEO of Telesat is a close friend of the Prime Minister . He just landed an untendered contract worth $2.3 billion. Why is the Liberal government not following an ethical, transparent and competitive process for a $2.3-billion contract? Who on the other side has the nerve to stand up to try to defend that? Who will dare to stand up? I hope no one—\nJohn Brassard (Barrie South—Innisfil, CPC): Mr. Speaker, 2.3 million Canadians are using food banks every month, mortga…",
+  "speakers": [
+   "Eric Lefebvre (Richmond—Arthabaska—des-Sources, CPC)",
+   "John Brassard (Barrie South—Innisfil, CPC)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Statements by MembersPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/25/Statements by MembersPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Statements by Members — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/25/jacques-gourde-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1
+   }
+  },
+  "excerpt": "…r money. Wealthy Liberal real estate speculators in B.C. got $1.4 billion in government bailouts. Now Ecostrat, led by the brother of the Minister of Artificial Intelligence , is getting nearly $3 million in government subsidies.\n While those close to power are benefiting from this bountiful generosity, the Liberals are fast-tracking expropriations for their $243‑billion Alto train project, including eliminating all public hearings. They have no intention of consulting the public. They think they can do whatever they want. They want to ram their project down Canadians' throats and give the land they steal from farmers to their Liberal friends.\n They may try to silence the people whose land i…",
+  "speakers": [
+   "Jacques Gourde (Lévis—Lotbinière, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/25/Statements by MembersGiller Prize Winner": {
+  "id": "house:/debates/2026/11/25/Statements by MembersGiller Prize Winner",
+  "source": "House debates",
+  "date": "2026-11-25",
+  "title": "Statements by Members — Giller Prize Winner",
+  "url": "https://openparliament.ca/debates/2026/11/25/kent-macdonald-1/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "carpenter": 1
+   }
+  },
+  "excerpt": "…ry. It is a practice that has spanned generations back home and has always acted as a special way of bringing our communities together. Nicholas is a carpenter and a fisherman, and he is now one of Canada's finest writers. His newest work draws deeply from the people, places and experiences that shape Atlantic Canada. It reflects the strength of family, the complexity of belonging and the enduring connection we feel to the communities we call home.\n This achievement shines a national spotlight on P.E.I.'s rich literary tradition and serves as an inspiration to aspiring writers in communities big and small. I ask the House to join me in congratulating Nicholas, his wife Norma Jean and his dau…",
+  "speakers": [
+   "Kent MacDonald (Cardigan, Lib.)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Government OrdersBusiness of Supply": {
+  "id": "house:/debates/2026/11/24/Government OrdersBusiness of Supply",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Government Orders — Business of Supply",
+  "url": "https://openparliament.ca/debates/2026/11/24/pierre-poilievre-3/",
+  "topics": [
+   "ai",
+   "trades"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 2,
+    "AI": 1,
+    "data centre": 1
+   },
+   "trades": {
+    "skilled trade": 2,
+    "Red Seal": 1
+   }
+  },
+  "excerpt": "…as it relates to the training and the importance of doing that at the same time, but that is exactly what we are doing. We are trying to have 100,000 Red Seal skilled trade workers. We have training programs in place, but what he is dodging is that members of his own caucus are outright calling not for reform and not for adjustment but for the temporary foreign worker program to be eliminated in its entirety. He should stand in his place here in the House and say that that is a ludicrous idea, that we need skilled trade workers and that we have to support Canadians and give them greater opportunity in the economy, but, at the same time, the position of the member for Calgary Nose Hill and th…",
+  "speakers": [
+   "Hon. Kody Blois",
+   "Hon. Michelle Rempel Garner (Calgary Nose Hill, CPC)",
+   "Hon. Pierre Poilievre",
+   "Vincent Ho (Richmond Hill South, CPC)"
+  ],
+  "n_speeches": 4,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Oral QuestionsImmigration, Refugees and Citizenship": {
+  "id": "house:/debates/2026/11/24/Oral QuestionsImmigration, Refugees and Citizenship",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Oral Questions — Immigration, Refugees and Citizenship",
+  "url": "https://openparliament.ca/debates/2026/11/24/pierre-poilievre-8/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "skilled trades": 1,
+    "tradespeople": 2,
+    "apprentices": 2,
+    "plumber": 1,
+    "Building Trades": 1
+   }
+  },
+  "excerpt": "…es and Minister responsible for the Federal Economic Development Agency for Northern Ontario, Lib.): Mr. Speaker, this morning, I stood with Canada's Building Trades Unions and with young plumber apprentices. In fact, six of them there were working on Parliament next door. \n Let me tell members about the opportunity in the skilled trades. In fact, 18,000 apprentices have applied for the $5,000 completion bonus to date. What we hear over and over is that there is a future in the trades. These are great-paying jobs. We are there to help support people to take up the opportunities for training, complete their training and build Canada strong.\nHon. Patty Hajdu (Minister of Jobs and Families and…",
+  "speakers": [
+   "Hon. Patty Hajdu (Minister of Jobs and Families and Minister responsible for the Federal Economic Development Agency for Northern Ontario, Lib.)",
+   "Hon. Pierre Poilievre (Leader of the Opposition, CPC)"
+  ],
+  "n_speeches": 3,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Oral QuestionsPublic Services and Procurement": {
+  "id": "house:/debates/2026/11/24/Oral QuestionsPublic Services and Procurement",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Oral Questions — Public Services and Procurement",
+  "url": "https://openparliament.ca/debates/2026/11/24/gabriel-hardy-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 4,
+    "AI": 5
+   }
+  },
+  "excerpt": "…eral government recently doled out $2.2 million to a company by the name of Ecostrat, owned by none other than Jordan Solomon, brother of the Liberal AI minister . Much like the recent Cohere AI purchase, we can clearly see that Liberal insiders are the first to line their pockets when the government tenders contracts. \n Can the Minister of Artificial Intelligence and Digital Innovation please explain why Canadians' tax dollars should be dispensed to his family members?\nBlaine Calkins (Ponoka—Didsbury, CPC): Mr. Speaker, this is how it works. The Prime Minister appoints Jordan Solomon's brother as the AI minister , and then Jordan Solomon, the CEO at Ecostrat, lobbies 25 federal bodies. One…",
+  "speakers": [
+   "Blaine Calkins (Ponoka—Didsbury, CPC)",
+   "Gabriel Hardy (Montmorency—Charlevoix, CPC)"
+  ],
+  "n_speeches": 4,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Oral QuestionsForestry Industry": {
+  "id": "house:/debates/2026/11/24/Oral QuestionsForestry Industry",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Oral Questions — Forestry Industry",
+  "url": "https://openparliament.ca/debates/2026/11/24/pierre-poilievre-9/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 2
+   }
+  },
+  "excerpt": "…andal.\n The Liberal government just handed $2.2 million over to Ecostrat, a company run by none other than Jordan Solomon, the brother of the Liberal AI minister . From art dealing to self-dealing, from the Group of Seven to the family of two, hard-earned tax dollars are coming out of the pockets of Canadians who cannot afford their groceries and going into the pockets of Liberal insiders.\n Why did the Prime Minister force taxpayers to fork over so much money to his Minister of AI ?…",
+  "speakers": [
+   "Hon. Pierre Poilievre (Leader of the Opposition, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Statements by MembersThe Economy": {
+  "id": "house:/debates/2026/11/24/Statements by MembersThe Economy",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Statements by Members — The Economy",
+  "url": "https://openparliament.ca/debates/2026/11/24/aaron-gunn-3/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 1
+   }
+  },
+  "excerpt": "…sland—Powell River, CPC): Mr. Speaker, it sure helps to have close ties with the Liberal Party. It is giving $1.6 billion of taxpayer money to Cohere AI, a company valued at more than $36 billion. Meanwhile, Telesat, a company whose CEO is a close personal friend of the Prime Minister , got $2.3 billion. We also have the condo developer bailout in B.C. That is another $1.4 billion to bail out billionaire Liberal condo developers who built condos no one could afford. The Prime Minister's wife was appointed as oceans envoy. No one really knows the total budget because the Liberals will not release any details and they voted down calls for public testimony. \n Now we have the latest doozy, Ecost…",
+  "speakers": [
+   "Aaron Gunn (North Island—Powell River, CPC)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "house:/debates/2026/11/24/Routine ProceedingsCommittees of the House": {
+  "id": "house:/debates/2026/11/24/Routine ProceedingsCommittees of the House",
+  "source": "House debates",
+  "date": "2026-11-24",
+  "title": "Routine Proceedings — Committees of the House",
+  "url": "https://openparliament.ca/debates/2026/11/24/john-brassard-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 3,
+    "AI": 3
+   }
+  },
+  "excerpt": "…in both official languages, the seventh report of the Standing Committee on Access to Information, Privacy and Ethics, entitled “Challenges Posed by Artificial Intelligence and its Regulation”.\n Before I hand over the report, I want to thank all the witnesses who participated in the report. I also want to thank all of our staff, the technicians, the clerk and the analysts for the preparation of the report. I am proud to present the report to the House.\nAaron Gunn (North Island—Powell River, CPC): Mr. Speaker, I rise today to submit the Conservative dissenting report on artificial intelligence and its regulation. While we do recognize the importance of AI in the modern economy, we also have…",
+  "speakers": [
+   "Aaron Gunn (North Island—Powell River, CPC)",
+   "John Brassard (Barrie South—Innisfil, CPC)"
+  ],
+  "n_speeches": 2,
+  "first_seen": "2026-12-01"
+ },
+ "notice:/committees/official-languages/45-1/54/": {
+  "id": "notice:/committees/official-languages/45-1/54/",
+  "source": "Committee notice",
+  "date": "2026-12-02",
+  "title": "Official Languages — meeting 54 (notice)",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/LANG/meeting-54/notice",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1
+   }
+  },
+  "excerpt": "…ssioner, Strategic Orientation and External Relations Branch \n • Patrick Wolfe, Assistant Commissioner, Compliance and Enforcement \n Repercussions of Artificial Intelligence on Official Languages \n Witnesses \n Office of the Commissioner of Official Languages • Kelly Burke, Commissioner of Official Languages \n • Mathew Croitoru, Acting General Counsel, Legal Services \n • Pierre Leduc, Assistant Commissioner, Strategic Orientation and External Relations Branch \n • Patrick Wolfe, Assistant Commissioner, Compliance and Enforcement \n 6:00 p.m. to 6:30 p.m. \n In Camera \n Minority-Language Education Continuum \n Consideration of Draft Report \n Clerk of the committee \n Madeleine Martin (613-947-8891)…",
+  "committee": "Official Languages",
+  "upcoming": true,
+  "first_seen": "2026-12-01"
+ },
+ "notice:/committees/science-and-research/45-1/52/": {
+  "id": "notice:/committees/science-and-research/45-1/52/",
+  "source": "Committee notice",
+  "date": "2026-12-01",
+  "title": "Science and Research — meeting 52 (notice)",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-52/notice",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1
+   }
+  },
+  "excerpt": "…f Executive Officer ( by videoconference ) Amended Section Tech-Access Canada • Ken Doyle, Executive Director \n 12:00 p.m. to 1:00 p.m. \n In Camera \n Artificial Intelligence \n Consideration of Draft Report \n Clerk of the committee \n Cédric Taquet (613-943-9388) \n 2026-11-30 11:41 a.m.…",
+  "committee": "Science and Research",
+  "upcoming": false,
+  "first_seen": "2026-12-01"
+ },
+ "notice:/committees/finance/45-1/63/": {
+  "id": "notice:/committees/finance/45-1/63/",
+  "source": "Committee notice",
+  "date": "2026-12-01",
+  "title": "Finance — meeting 63 (notice)",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/FINA/meeting-63/notice",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 1
+   }
+  },
+  "excerpt": "…erhouse, Former head of information security for the Government of Quebec ( by videoconference ) International Observatory on the Societal Impacts of AI and Digital Technologies • Nadia Naffi, Co-Head of the Education and Empowerment Hub Questrade Inc. • Tanya Woods, Managing Director, Government and Regulatory Affairs ( by videoconference ) \n Clerks of the committee \n Danielle Widmer (613-992-9753) \n Mathieu Clark (613-992-9753) \n 2026-11-30 2:04 p.m.…",
+  "committee": "Finance",
+  "upcoming": false,
+  "first_seen": "2026-12-01"
+ },
+ "notice:/committees/ethics/45-1/62/": {
+  "id": "notice:/committees/ethics/45-1/62/",
+  "source": "Committee notice",
+  "date": "2026-11-30",
+  "title": "Access to Information, Privacy and Ethics — meeting 62 (notice)",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-62/notice",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 1,
+    "Algorithmic": 1
+   }
+  },
+  "excerpt": "…(ETHI) 45th Parliament, 1st Session \n Meeting 62 \n Monday, November 30, 2026 , 11:00 a.m. to 1:00 p.m. \n Room 035-B, West Block \n Televised \n Use of Artificial Intelligence in Algorithmic Pricing \n Witnesses \n 11:00 a.m. to 12:00 p.m. Air Canada • David Rheault, Vice President, Government and Community Relations \n • Kevin Strohmaier, Managing Director, Revenue Optimization Ticketmaster Canada • Shabnum Durrani, Vice President, Public Affairs \n 12:00 p.m. to 1:00 p.m. Amazon Canada • Susie Heath, Principal, Public Policy (Canada) ( by videoconference ) \n • Nicole Foster, Director, Amazon Web Services, Global AI and Canada Public Policy ( by videoconference ) Retail Council of Canada • Kim Fu…",
+  "committee": "Access to Information, Privacy and Ethics",
+  "upcoming": false,
+  "first_seen": "2026-12-01"
+ },
+ "notice:/committees/ethics/45-1/61/": {
+  "id": "notice:/committees/ethics/45-1/61/",
+  "source": "Committee notice",
+  "date": "2026-11-25",
+  "title": "Access to Information, Privacy and Ethics — meeting 61 (notice)",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-61/notice",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "Algorithmic": 1
+   }
+  },
+  "excerpt": "…st Session \n Meeting 61 \n Wednesday, November 25, 2026 , 4:30 p.m. to 6:30 p.m. \n Room 430, Wellington Building, 197 Sparks Street \n Webcast \n Use of Artificial Intelligence in Algorithmic Pricing \n Witnesses \n 4:30 p.m. to 5:30 p.m. As an individual • Aaron Shull, Senior Fellow, Centre for International Governance Innovation \n • Chantal Bernier, Co-chair, Global Privacy and Cybersecurity Group, Dentons \n 5:30 p.m. to 6:30 p.m. As an individual • Pierre Larouche, Professor, Law and Innovation, Faculty of Law, Université de Montréal Public Interest Advocacy Centre • Tahira Dawood, Acting General Counsel ( by videoconference ) \n • Sanjida Rashid, Public Interest Articling Fellow ( by videoconf…",
+  "committee": "Access to Information, Privacy and Ethics",
+  "upcoming": false,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/ethics/45-1/59/": {
+  "id": "cttee:/committees/ethics/45-1/59/",
+  "source": "Committee evidence",
+  "date": "2026-11-18",
+  "title": "Access to Information, Privacy and Ethics — meeting 59",
+  "url": "https://openparliament.ca/committees/ethics/45-1/59/the-chair-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 3,
+    "AI": 24,
+    "machine learning": 2,
+    "automated decision-making": 3,
+    "algorithmic": 50,
+    "chatbots": 5
+   }
+  },
+  "excerpt": "…address the committee, and then we'll follow with Ms. Scassa. Go ahead, sir, for five minutes.\nAvi Goldfarb (Professor of Marketing and Rotman Chair, Artificial Intelligence and Healthcare, Rotman School of Management, University of Toronto, As an Individual): Thanks for the invitation. I'm happy to discuss AI in algorithmic pricing.\n I'm an economist and a professor of marketing at the University of Toronto, where I hold the Rotman chair in AI and health care. My research focuses on the economics of information technology, including research on AI, with an emphasis on marketing, health care and platform applications.\n Algorithmic pricing is the use of programs to automate the setting of pri…",
+  "committee": "Access to Information, Privacy and Ethics",
+  "speakers": [
+   "Aaron Gunn",
+   "Avi Goldfarb",
+   "Avi Goldfarb (Professor of Marketing and Rotman Chair, Artificial Intelligence and Healthcare, Rotman School of Management, University of Toronto, As an Individual)",
+   "Florian Kerschbaum (Professor, Cheriton School of Computer Science, University of Waterloo, As an Individual)",
+   "Jamil Jivani",
+   "Jason Groleau",
+   "Jason Groleau (Beauce, CPC)",
+   "Leslie Church"
+  ],
+  "n_speeches": 29,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/foreign-affairs/45-1/51/": {
+  "id": "cttee:/committees/foreign-affairs/45-1/51/",
+  "source": "Committee evidence",
+  "date": "2026-11-18",
+  "title": "Foreign Affairs and International Development — meeting 51",
+  "url": "https://openparliament.ca/committees/foreign-affairs/45-1/51/stephen-j-toope-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 1
+   }
+  },
+  "excerpt": "…lace what Professor Cooper was talking about: a parallel move to so-called coalitions of the willing focused on specific issues such as, for example, AI regulation and the creation of shared open-source models. Indeed, my own organization, CIFAR, is committed to building those coalitions through science diplomacy, but such coalitions cannot do what strong and stable institutions can do.\n Realism does not mean abandoning the foundations that our predecessors built. It does mean that we must champion institutional reforms and do so consistently over the longer term, not losing focus whimsically and unpredictably, as Canada has done far too often over the last few decades.\n Thank you.…",
+  "committee": "Foreign Affairs and International Development",
+  "speakers": [
+   "Stephen J. Toope (President and Chief Executive Officer, Canadian Institute for Advanced Research)"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/finance/45-1/59/": {
+  "id": "cttee:/committees/finance/45-1/59/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Finance — meeting 59",
+  "url": "https://openparliament.ca/committees/finance/45-1/59/tamara-jansen-36/",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "Red Seal": 1
+   }
+  },
+  "excerpt": "Tamara Jansen: Your office says that additional performance information is needed to determine whether we'll actually produce 100,000 Red Seal workers. Is that correct?…",
+  "committee": "Finance",
+  "speakers": [
+   "Tamara Jansen"
+  ],
+  "n_speeches": 1,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/government-operations/45-1/58/": {
+  "id": "cttee:/committees/government-operations/45-1/58/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Government Operations and Estimates — meeting 58",
+  "url": "https://openparliament.ca/committees/government-operations/45-1/58/daniel-perry-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 1,
+    "AI": 2,
+    "sovereign cloud": 2
+   }
+  },
+  "excerpt": "…-century business council. We represent over 180 Canadian headquartered, high-growth technology companies operating across various sectors, including artificial intelligence, digital infrastructure, advanced manufacturing and defence.\n Today's study on buying Canadian comes at an appropriate time. Public procurement in Canada makes up 15% of our GDP. Historically, the federal government has rarely used it as a tool to spur innovation, help our economy grow or build our sovereignty.\n Our members feel this every day. We hear from them that it is easier to sell to a foreign government than it is to our own government. Take Raven Connected, an Ottawa-based company that turns city vehicles into r…",
+  "committee": "Government Operations and Estimates",
+  "speakers": [
+   "Daniel Perry (Director, Federal Affairs, Council of Canadian Innovators)",
+   "Hon. Jenna Sudds",
+   "Laurent Carbonneau",
+   "Mike Greenley"
+  ],
+  "n_speeches": 4,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/canadian-heritage/45-1/53/": {
+  "id": "cttee:/committees/canadian-heritage/45-1/53/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Canadian Heritage — meeting 53",
+  "url": "https://openparliament.ca/committees/canadian-heritage/45-1/53/laurence-grondin-robillard-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 4,
+    "AI": 17,
+    "algorithmic": 7,
+    "chatbots": 3
+   }
+  },
+  "excerpt": "…not propose mandatory takedowns of most categories of harmful speech, it could have an equally significant chilling effect, because social media and AI companies will not know in advance which speech the digital safety commissioner will criticize when they file their digital safety plans or what regulations the commissioner may create in the future. Where the law is unclear, social media and AI companies will err on the side of censoring more lawful expression.\n Perhaps the most insidious aspect of this proposal is that it would require social media and AI companies to report on lawful speech that they have removed. The rational response for any social media or AI company that wants to stay…",
+  "committee": "Canadian Heritage",
+  "speakers": [
+   "Bienvenu-Olivier Ntumba",
+   "Carol Todd",
+   "Carol Todd (Founder and Mother, Amanda Todd Legacy Society)",
+   "Jenny Yuen",
+   "Jenny Yuen (Executive Vice-President, Strategic Partnerships and Government Relations, Kids Help Phone)",
+   "Josh Dehaas",
+   "Josh Dehaas (Interim Litigation Director, Canadian Constitution Foundation)",
+   "Laurence Grondin-Robillard"
+  ],
+  "n_speeches": 18,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/environment/45-1/55/": {
+  "id": "cttee:/committees/environment/45-1/55/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Environment and Sustainable Development — meeting 55",
+  "url": "https://openparliament.ca/committees/environment/45-1/55/apoorv-sinha-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 2,
+    "data centres": 1
+   }
+  },
+  "excerpt": "…rth America, we believe this is the toughest clean-tech financing environment in the 21st century. While venture capital is abundant for software and AI plays, industrial hardware and first-of-a-kind commercial facilities face a severe valley of death. Private finance, especially at the project level, does not step in until a facility has years of continuous operating data, and equity markets are unwilling to shoulder 100% of this risk without having the performance on hand.\n To help bridge this, there are three strong recommendations that we would like the committee to consider.\n First, we want to applaud the government for the work that has already happened and has been put into law with t…",
+  "committee": "Environment and Sustainable Development",
+  "speakers": [
+   "Apoorv Sinha (President and Co-Founder, Carbon Upcycling Technologies Inc.)",
+   "Melissa Hillier",
+   "Sean Lowrie (Head of External Affairs, Arca Climate Technologies)"
+  ],
+  "n_speeches": 3,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/house-affairs/45-1/47/": {
+  "id": "cttee:/committees/house-affairs/45-1/47/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Procedure and House Affairs — meeting 47",
+  "url": "https://openparliament.ca/committees/house-affairs/45-1/47/the-chair-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 58,
+    "AI": 171,
+    "machine learning": 3,
+    "large language models": 2,
+    "algorithmic": 2,
+    "chatbot": 2
+   }
+  },
+  "excerpt": "…re detailed website with lots more information relative to some other parties. It's a risk to be aware of. A lot of it is just looking at the sources AI provides and trying to educate voters around that.\n In the longer term, the question is how to get high-quality information onto AI models. I'm appearing as an individual, so I can't speak to The Economist institutionally. Working out some means by which paywalled outlets such as ours and others are compensated to get that information onto AI platforms is almost certainly going to be, eventually, the direction of travel. Right now, definitely that pollution of low-quality links sustaining and justifying AI contributions is a pretty serious o…",
+  "committee": "Procedure and House Affairs",
+  "speakers": [
+   "Anita Vandenbeld",
+   "Anita Vandenbeld (Ottawa West—Nepean, Lib.)",
+   "Antoine Lemor",
+   "Antoine Lemor (Researcher in Public Policy and Computational Social Science, As an Individual)",
+   "Archie Hall",
+   "Archie Hall (Acting Economics Editor, The Economist, As an Individual)",
+   "Beatrice Wayne",
+   "Beatrice Wayne (Director of Research and Policy, Samara Centre for Democracy)"
+  ],
+  "n_speeches": 63,
+  "first_seen": "2026-12-01"
+ },
+ "cttee:/committees/industry-and-technology/45-1/55/": {
+  "id": "cttee:/committees/industry-and-technology/45-1/55/",
+  "source": "Committee evidence",
+  "date": "2026-11-17",
+  "title": "Industry and Technology — meeting 55",
+  "url": "https://openparliament.ca/committees/industry-and-technology/45-1/55/keldon-bester-1/",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 5,
+    "algorithmic": 3,
+    "chatbot": 3
+   }
+  },
+  "excerpt": "…ept of fair and open pricing, a foundational concept for both competition and consumer protection. Today, that concept is under threat by the rise of algorithmic pricing practices that have already provoked strong negative reactions from Canadians. Whatever you call it—algorithmic pricing, surveillance pricing or personalized pricing—this practice of opaque, individualized prices based on personal information has the potential to undermine competition and may prove to be a defining consumer protection issue of our time.\n When it comes to who needs protecting, federal policy-makers should also take a broad definition of consumers, especially in the platform markets that increasingly make up t…",
+  "committee": "Industry and Technology",
+  "speakers": [
+   "Keldon Bester (Executive Director, Canadian Anti-Monopoly Project)",
+   "Mark Colgate (Professor in Service Excellence, As an Individual)",
+   "Maxime Dorais (Co-Executive Director, Union des consommateurs)",
+   "Michael Ma",
+   "Noah Zon",
+   "Vasiliki Bednar",
+   "Vasiliki Bednar (Managing Director, The Canadian Shield Institute for Public Policy)"
+  ],
+  "n_speeches": 8,
+  "first_seen": "2026-12-01"
+ },
+ "bill:C-43:PassedHouseFirstReadingDateTime": {
+  "id": "bill:C-43:PassedHouseFirstReadingDateTime",
+  "source": "Bills",
+  "date": "2026-11-26",
+  "title": "Bill C-43: Budget 2026 Implementation Act, No. 1",
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "Apprentice": 9,
+    "Red Seal": 4
+   }
+  },
+  "excerpt": "…to the 2025 and subsequent taxation years.\n 12   ( 1 )   Subsection 56 ( 1 ) of the Act is amended by adding the following after paragraph (n.‍ 1 ):\n Red Seal Completion Bonus \n Start of inserted block (n.‍ 2 )   the total of all amounts, each of which is an amount received by the taxpayer in the year under the Red Seal Completion Bonus program administered by the Department of Employment and Social Development; \n End of inserted block \n ( 2 )   Subsection ( 1 ) is deemed to have come into force on April 28, 2026. \n 13   ( 1 )   Paragraph 60 (p) of the Act is replaced by the following:\n Repayment of apprenticeship grants \n (p)   the total of all amounts each of which is an amount paid in the…",
+  "status": "At second reading in the House of Commons",
+  "bill": "C-43",
+  "government_bill": false,
+  "in_title": false,
+  "long_title": "An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026",
+  "sponsor": "",
+  "stage": "First reading (House)",
+  "first_seen": "2026-12-01"
+ },
+ "senate:107:32": {
+  "id": "senate:107:32",
+  "source": "Senate debates",
+  "date": "2026-11-26",
+  "title": "Innovation, Science and Economic Development",
+  "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/107db_2026-11-26-e#32",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial Intelligence": 1,
+    "AI": 1,
+    "Data Centres": 7
+   }
+  },
+  "excerpt": "Data Centres\n Hon. Andrew Cardozo: My question is for the Government Representative in the Senate. I’m finding myself in radical agreement with President Trump. I hope that gets people’s attention. \n Last week, he threatened to heavily tax American companies that build data centres outside of the United States. This is good. The question for us is this: How do we build data centres in Canada that meet our needs? \n In September, the government released a document entitled “Canada’s Responsible Data Centre Development Principles.” The Federation of Canadian Municipalities has issued a similar document. Will the government consider working with provinces, territories and municipalities to devel…",
+  "first_seen": "2026-12-01"
+ },
+ "senate:107:42": {
+  "id": "senate:107:42",
+  "source": "Senate debates",
+  "date": "2026-11-26",
+  "title": "Public Safety",
+  "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/107db_2026-11-26-e#42",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 3
+   }
+  },
+  "excerpt": "…folks who are incarcerated. \n Everyone spoke about the so-called SAFER program. “SAFER” stands for Security Assessment for Evaluating Risk. It is an AI tool that assigns each incarcerated person a score, and that score determines their security classification. \n The program is now in place across all of Ontario’s jails, but it is also the subject of a class-action lawsuit, the allegation being that the program breaches Black inmates’ rights under section 15 of the Charter. The claim alleges that Black inmates are assigned higher security classifications at higher rates than non-Black inmates, leading to more restrictive conditions of confinement and perpetuating anti-Black racism. \n Senator…",
+  "first_seen": "2026-12-01"
+ },
+ "senate:106:33": {
+  "id": "senate:106:33",
+  "source": "Senate debates",
+  "date": "2026-11-25",
+  "title": "Employment and Social Development",
+  "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e#33",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 1
+   }
+  },
+  "excerpt": "…s so that Canadians can assess whether these investments are leading to sustained employment?\n Senator Moreau: Let me first add that the government’s AI strategy will support up to 90,000 jobs and work placements to help young Canadians start their careers as well. \n To your question, every year, the department reports its results, which are published online through the Departmental Results Report. This forms a key part of the federal government’s expenditure reporting cycle, which outlines what each department or agency achieved over the past fiscal year and indicates whether they met the goals and commitments set out in their departmental plans.…",
+  "first_seen": "2026-12-01"
+ },
+ "senate:105:15": {
+  "id": "senate:105:15",
+  "source": "Senate debates",
+  "date": "2026-11-24",
+  "title": "Francophonie Summit",
+  "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/105db_2026-11-24-e#15",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 1
+   }
+  },
+  "excerpt": "…ological progress and showcase entrepreneurial excellence within the Francophonie.\n One thing that came up in nearly every discussion was the rise of artificial intelligence and the way the Francophonie should position itself in the face of this rapidly changing technology.\n What made me most proud was to see the huge contribution that that all of Canada’s French-speaking communities make to the international Francophonie. The vitality of our francophone communities was celebrated, particularly at the Village de la Francophonie, where Acadia and the Canadian francophonie captured the spotlight.\n This year was also very special for the Canadian francophonie and the Franco-Manitoban community,…",
+  "first_seen": "2026-12-01"
+ },
+ "senate:105:51": {
+  "id": "senate:105:51",
+  "source": "Senate debates",
+  "date": "2026-11-24",
+  "title": "Innovation, Science and Economic Development",
+  "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/105db_2026-11-24-e#51",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "AI": 2,
+    "deepfakes": 5
+   }
+  },
+  "excerpt": "…his victim a slightly more courteous and helpful response.\n Reddit, an American platform that is very popular in Canada, also hosted these disgusting deepfakes. Reddit removed them after being alerted by the journalist, but the images had already been shared without consent, causing harm to the victims and triggering a wave of abusive comments. Shouldn’t we criminalize the possession and creation of these deepfakes, since no one —\n The Hon. the Speaker: Thank you, Senator Miville-Dechêne.\n (1500)\n Senator Moreau: The decision about whether to criminalize that must be made by parliamentarians. Currently, the protecting privacy and consumer data act, Bill C-36, will give Canadians a right to e…",
+  "first_seen": "2026-12-01"
+ },
+ "sen-notice:711332": {
+  "id": "sen-notice:711332",
+  "source": "Senate committee notice",
+  "date": "2026-11-25",
+  "title": "Senate National Finance — 2026-11-25 (notice)",
+  "url": "https://sencanada.ca/en/committees/NFFN/noticeofmeeting/711332/45-1",
+  "topics": [
+   "trades"
+  ],
+  "terms": {
+   "trades": {
+    "Skilled Trades": 1
+   }
+  },
+  "excerpt": "…digenous Services Canada \n Sarah Lawley, Assistant Deputy Minister, Health Policy Branch\n Health Canada \n Michael MacPhee, Assistant Deputy Minister, Skilled Trades, Young Canadians and Students Branch\n Employment and Social Development Canada \n Manon Nadeau-Beaulieu, Assistant Deputy Minister and Chief Financial Officer\n Crown-Indigenous Relations and Northern Affairs Canada \n Lynne René de Cotret, Assistant Deputy Minister, Oral Health Branch\n Health Canada \n Tasha Stefanis, Director General, Policy, Jordan's Principle and Inuit Child First Initiative, Children, Families and Learning Sector\n Indigenous Services Canada \n Antoine Thibodeau, Director General, Corporate Financial Planning and…",
+  "committee": "National Finance",
+  "upcoming": false,
+  "first_seen": "2026-12-01"
+ },
+ "sen-cttee:/en/content/sen/committee/451/secd/32ev-57967-e": {
+  "id": "sen-cttee:/en/content/sen/committee/451/secd/32ev-57967-e",
+  "source": "Senate committee evidence",
+  "date": "2026-11-18",
+  "title": "Senate National Security, Defence and Veterans Affairs — 2026-11-18",
+  "url": "https://sencanada.ca/en/content/sen/committee/451/secd/32ev-57967-e",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 1,
+    "AI": 1
+   }
+  },
+  "excerpt": "…’t know what tomorrow will bring. What we have today is going to change; that’s a guarantee. We’ve already heard from the folks who developed it that artificial intelligence, or AI, is three, four, five years ahead of where they thought it would be today.\n Would you agree that if we were too prescriptive in this legislation today, then tomorrow those same bad actors, criminal organizations and criminal enterprises would use that prescription to change their ways?\n Ms. Moellenkamp: If I may, one of the things we see at nCourage is that we are constantly having to change diversion techniques and opportunities because they are always two steps ahead of us. I would caution against being too pres…",
+  "committee": "National Security, Defence and Veterans Affairs",
+  "first_seen": "2026-12-01"
+ },
+ "sen-cttee:/en/content/sen/committee/451/nffn/65ev-57961-e": {
+  "id": "sen-cttee:/en/content/sen/committee/451/nffn/65ev-57961-e",
+  "source": "Senate committee evidence",
+  "date": "2026-11-17",
+  "title": "Senate National Finance — 2026-11-17",
+  "url": "https://sencanada.ca/en/content/sen/committee/451/nffn/65ev-57961-e",
+  "topics": [
+   "ai",
+   "trades"
+  ],
+  "terms": {
+   "ai": {
+    "artificial intelligence": 1,
+    "AI": 1
+   },
+   "trades": {
+    "Red Seal": 1
+   }
+  },
+  "excerpt": "…ion of extending the period is probably something we should look at. That is a great suggestion.\n One thing we have also done for young people is the Red Seal program to onboard 100,000 young people. Young people will certainly be a part of that cohort. Those are the kinds of things we need to do. We need to build this country at a speed and scale not seen in generations.\n If you look at the investment we’re making in infrastructure, there’s Churchill Falls. This is the new James Bay. We’re talking about what some people would estimate as 30,000 jobs for almost a decade. Look at what we are doing in Contrecœur and what’s going to happen at Roberts Bank on the West Coast. When you look at all…",
+  "committee": "National Finance",
+  "first_seen": "2026-12-01"
+ },
+ "gazette:p1:2026-11-28:notice-avis-eng.html:ne8": {
+  "id": "gazette:p1:2026-11-28:notice-avis-eng.html:ne8",
+  "source": "Canada Gazette Part 1",
+  "date": "2026-11-28",
+  "title": "INNOVATION, SCIENCE AND ECONOMIC DEVELOPMENT CANADA — Notice No. SPB-007-26  — Consultation on Legislative and Regulatory Modernization for Space Activities",
+  "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-28/html/notice-avis-eng.html#ne8",
+  "topics": [
+   "ai"
+  ],
+  "terms": {
+   "ai": {
+    "Artificial intelligence": 1
+   }
+  },
+  "excerpt": "…lative and Regulatory Modernization for Space Activities webpage .\n Interested parties should submit their comments no later than December 21, 2026.\n Artificial intelligence tools may be used to process the feedback received and aid in the generation of a non-attributed public summary.\n November 20, 2026\n Brian Chow \n Director\n Spectrum Policy Branch…",
+  "first_seen": "2026-12-01"
  }
 }

@@ -5,8 +5,27 @@
   "topics": [
    "trades"
   ],
-  "note": "Private member's bill for a national framework on skilled trades and labour mobility. Passed 2nd reading 295–21; HUMA did clause-by-clause on Nov 17.",
-  "short": "Skilled trades and labour mobility framework; clause-by-clause done at HUMA, report to the House next."
+  "note": "Private member's bill for a national framework on skilled trades and labour mobility. Passed 2nd reading 295–21; HUMA completed clause-by-clause (Nov 17) and tabled its report with amendments on Nov 30. Bill now at report stage in the House.",
+  "short": "Skilled trades and labour mobility framework; HUMA report with amendments tabled Nov 30 — now at report stage."
+ },
+ "C-43": {
+  "watch": true,
+  "importance": 5,
+  "topics": [
+   "trades"
+  ],
+  "note": "Budget 2026 Implementation Act No. 1. Introduced and received first reading Nov 26, 2026. Includes the $5,000 Red Seal apprenticeship completion bonus for certifications since April 1, 2025. At second reading in the House.",
+  "short": "Budget 2026 implementation bill with $5,000 Red Seal bonus; introduced Nov 26, at second reading."
+ },
+ "C-39": {
+  "watch": true,
+  "importance": 4,
+  "topics": [
+   "trades",
+   "ai"
+  ],
+  "note": "Building Canada Strong Act — accelerates major infrastructure projects and modifies federal labour relations. At report stage in the House as of Nov 30, with 225 amendments under debate. Opposition flags impacts on Indigenous rights, environmental protections, and workers' right to strike. NDP sought apprenticeship and skilled trades requirements. Bill also compared to Trump's data-centre fast-track legislation.",
+  "short": "C-39 at report stage with 225 amendments; opposition seeks stronger trades and labour protections."
  },
  "C-34": {
   "watch": true,

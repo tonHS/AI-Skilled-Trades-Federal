@@ -100,6 +100,23 @@
   "sponsor": ""
  },
  {
+  "bill": "C-43",
+  "title": "Bill C-43: Budget 2026 Implementation Act, No. 1",
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
+  "status": "At second reading in the House of Commons",
+  "latest_event": null,
+  "latest_event_date": "0001-01-01",
+  "terms": {
+   "trades": {
+    "Apprentice": 9,
+    "Red Seal": 4
+   }
+  },
+  "in_title": false,
+  "government_bill": false,
+  "sponsor": ""
+ },
+ {
   "bill": "C-216",
   "title": "Bill C-216: Promotion of Safety in the Digital Age Act",
   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-216",
@@ -135,7 +152,7 @@
   "bill": "C-266",
   "title": "Bill C-266: National Framework on Skilled Trades and Labour Mobility Act",
   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-266",
-  "status": "At consideration in committee in the House of Commons",
+  "status": "At report stage in the House of Commons",
   "latest_event": null,
   "latest_event_date": "0001-01-01",
   "terms": {
