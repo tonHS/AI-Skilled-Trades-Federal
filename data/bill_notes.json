@@ -14,18 +14,17 @@
   "topics": [
    "trades"
   ],
-  "note": "Budget 2026 Implementation Act No. 1. Introduced and received first reading Nov 26, 2026. Includes the $5,000 Red Seal apprenticeship completion bonus for certifications since April 1, 2025. At second reading in the House.",
-  "short": "Budget 2026 implementation bill with $5,000 Red Seal bonus; introduced Nov 26, at second reading."
+  "note": "Budget 2026 Implementation Act No. 1. First reading Nov 26, second reading and referral to committee Dec 7, 2026. Its text makes the $5,000 Red Seal Completion Bonus taxable and subject to withholding, and increases the maximum weeks of regular EI benefits for certain apprentices. Now in committee in the House.",
+  "short": "Budget 2026 bill: Red Seal bonus becomes taxable, longer EI for some apprentices; in committee."
  },
  "C-39": {
   "watch": true,
   "importance": 4,
   "topics": [
-   "trades",
-   "ai"
+   "trades"
   ],
-  "note": "Building Canada Strong Act — accelerates major infrastructure projects and modifies federal labour relations. At report stage in the House as of Nov 30, with 225 amendments under debate. Opposition flags impacts on Indigenous rights, environmental protections, and workers' right to strike. NDP sought apprenticeship and skilled trades requirements. Bill also compared to Trump's data-centre fast-track legislation.",
-  "short": "C-39 at report stage with 225 amendments; opposition seeks stronger trades and labour protections."
+  "note": "Building Canada Strong Act — accelerates major infrastructure projects and modifies federal labour relations. Passed third reading in the House on Dec 3 and in the Senate on Dec 16; received Royal Assent Dec 16, 2026.",
+  "short": "Building Canada Strong Act received Royal Assent Dec 16."
  },
  "C-34": {
   "watch": true,

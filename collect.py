@@ -137,12 +137,13 @@ def log(msg):
     print(msg, file=sys.stderr, flush=True)
 
 
-def rec(id_, source, date, title, url, text, extra=None):
+def rec(id_, source, date, title, url, text, extra=None, topics=None):
+    """topics: used only when the text has no keyword match (e.g. a bill on watch)."""
     m = match(text)
-    if not m:
+    if not m and not topics:
         return None
     r = {"id": id_, "source": source, "date": date, "title": title, "url": url,
-         "topics": sorted(m), "terms": m, "excerpt": excerpt(text)}
+         "topics": sorted(m or topics), "terms": m, "excerpt": excerpt(text)}
     if extra:
         r.update(extra)
     return r
@@ -271,6 +272,12 @@ def bills(since):
     out, watch = [], []
     if not body:
         return out
+    # Bills marked "watch" in bill_notes.json are always kept, even with no keyword match
+    notes_path = os.path.join(DATA, "bill_notes.json")
+    notes = {}
+    if os.path.exists(notes_path):
+        with open(notes_path, encoding="utf-8") as f:
+            notes = json.load(f)
     for b in json.loads(body):
         num = b["NumberCode"]
         head = " ".join(filter(None, [b.get("LongTitleEn"), b.get("ShortTitleEn"),
@@ -281,7 +288,8 @@ def bills(since):
         text = head + "\n" + strip_tags(main.group(0) if main else full)
         in_title = match(head)
         m = match(text)
-        if not m:
+        note = notes.get(num, {})
+        if not m and not note.get("watch"):
             continue
         url = f"https://www.parl.ca/legisinfo/en/bill/{SESSION}/{num.lower()}"
         title = f"Bill {num}: {b.get('ShortTitleEn') or b['LongTitleEn']}"
@@ -302,8 +310,10 @@ def bills(since):
             events.append((b.get("LatestBillEventDateTime"), ev + (f" — {cname}" if cname else ""), "event:" + ev))
         for v, stage, key in events:
             if v and v[:10] >= since and not v.startswith("0001"):
-                out.append(rec(f"bill:{num}:{key}", "Bills", v[:10], title, url, text,
-                               dict(extra, stage=stage)))
+                item = rec(f"bill:{num}:{key}", "Bills", v[:10], title, url, text,
+                           dict(extra, stage=stage), topics=note.get("topics"))
+                if item:
+                    out.append(item)
     with open(os.path.join(DATA, "bills.json"), "w") as f:
         json.dump(watch, f, indent=1, ensure_ascii=False)
     log(f"  {len(watch)} relevant bills, {len(out)} stage events")

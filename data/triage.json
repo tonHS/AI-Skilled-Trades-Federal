@@ -729,11 +729,10 @@
     "summary": ""
   },
   "notice:/committees/science-and-research/45-1/50/": {
-    "material": true,
-    "kind": "Committee report",
-    "importance": 3,
-    "summary": "The Science and Research committee is drafting its report on artificial intelligence.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "cttee:/committees/science-and-research/45-1/50/": {
     "material": false,
@@ -1725,18 +1724,16 @@
     "summary": ""
   },
   "sen-notice:710396": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Senate Social Affairs committee (AI study, Nov 25) heard from Ajay Agrawal (U of T), Lily Chang and Elizabeth Kwan (Canadian Labour Congress), Wendy Cukier (TMU Diversity Institute), George Lafond (Indigenous AI Advisory Circle), and Charlotte-Anne Malischewski (Canadian Human Rights Commission) on AI and work.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "sen-notice:710604": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Senate Social Affairs committee (AI study, Nov 26) heard from Valerio De Stefano (Osgoode Hall, Canada Research Chair), Karen Hughes (U of Alberta), and Lyse Langlois (International Observatory on Societal Impacts of AI).",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "house:/debates/2026/11/30/Government OrdersProtecting Privacy and Consumer Data Act": {
     "material": true,
@@ -1934,39 +1931,34 @@
     "short": "ETHI tables \"Challenges Posed by Artificial Intelligence and its Regulation\" — CPC dissent argues for stronger enforceable oversight."
   },
   "notice:/committees/official-languages/45-1/54/": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Official Languages committee (meeting 54, Dec 2) will hear from the Office of the Commissioner of Official Languages on repercussions of AI on official languages, with testimony from Strategic Orientation and Compliance branches.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "notice:/committees/science-and-research/45-1/52/": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Science and Research committee (meeting 52, Dec 1) will hear from Tech-Access Canada on AI, followed by an in-camera draft-report consideration on artificial intelligence.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "notice:/committees/finance/45-1/63/": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Finance committee (meeting 63, Dec 1) will hear from the International Observatory on the Societal Impacts of AI and Digital Technologies (Nadia Naffi) alongside a former head of information security for the Government of Quebec, in a study that includes AI governance.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "notice:/committees/ethics/45-1/62/": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "ETHI (meeting 62, Nov 30, televised) continued its \"Use of Artificial Intelligence in Algorithmic Pricing\" study, West Block.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "notice:/committees/ethics/45-1/61/": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "ETHI (meeting 61, Nov 25) continued \"Use of Artificial Intelligence in Algorithmic Pricing\" study; also addressed committee business.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "cttee:/committees/ethics/45-1/59/": {
     "material": true,
@@ -2027,8 +2019,8 @@
     "material": true,
     "kind": "Bill stage",
     "importance": 5,
-    "summary": "Bill C-43, Budget 2026 Implementation Act No. 1, introduced and received first reading in the House on November 26. The bill includes the $5,000 Red Seal apprenticeship completion bonus for certifications since April 1, 2025.",
-    "short": "C-43 (Budget 2026 Implementation Act No. 1) introduced Nov 26 — includes the $5,000 Red Seal apprenticeship completion bonus."
+    "summary": "Bill C-43, Budget 2026 Implementation Act No. 1, received first reading in the House on November 26. Its text makes the Red Seal Completion Bonus taxable and allows more weeks of EI benefits for certain apprentices.",
+    "short": "C-43 (Budget 2026 Implementation Act No. 1) introduced Nov 26; it would make the Red Seal bonus taxable."
   },
   "senate:107:32": {
     "material": true,
@@ -2065,11 +2057,10 @@
     "short": ""
   },
   "sen-notice:711332": {
-    "material": true,
-    "kind": "Committee study",
-    "importance": 2,
-    "summary": "Senate National Finance committee (Nov 25, Supp. Estimates B) heard from ESDC's Michael MacPhee (ADM, Skilled Trades, Young Canadians and Students Branch) alongside officials from Indigenous Services Canada, Health Canada, and Crown-Indigenous Relations.",
-    "short": ""
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
   },
   "sen-cttee:/en/content/sen/committee/451/secd/32ev-57967-e": {
     "material": true,
@@ -2090,5 +2081,1026 @@
     "kind": "Passing mention",
     "importance": 0,
     "summary": ""
+  },
+  "bill:S-252:PassedSenateSecondReadingDateTime": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "bill:C-43:PassedHouseSecondReadingDateTime": {
+    "material": true,
+    "kind": "Bill stage",
+    "importance": 5,
+    "summary": "Bill C-43, Budget 2026 Implementation Act, No. 1, passed second reading in the House on December 7 and was referred to committee. Its text makes the Red Seal Completion Bonus taxable and allows more weeks of EI benefits for certain apprentices.",
+    "short": "C-43 passes second reading; it would make the Red Seal bonus taxable and extend EI for some apprentices."
+  },
+  "bill:S-251:PassedSenateSecondReadingDateTime": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/industry-and-technology/45-1/57/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/indigenous-affairs/45-1/49/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/transport/45-1/32/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/human-resources/45-1/57/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/house-affairs/45-1/49/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/government-operations/45-1/60/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "A Progressive Contractors Association witness told OGGO's Buy Canadian study that prevailing wage rules in the clean economy investment tax credits favour international building trades' collective agreements, and asked that all skilled tradespeople be able to take part.",
+    "short": ""
+  },
+  "cttee:/committees/finance/45-1/61/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/immigration/45-1/48/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/canadian-heritage/45-1/55/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/health/45-1/46/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/ethics/45-1/61/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "ETHI continued its study of AI in algorithmic pricing, hearing concerns about consent when personal information is used to set prices and about AI being used to fix prices.",
+    "short": ""
+  },
+  "cttee:/committees/foreign-affairs/45-1/52/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/industry-and-technology/45-1/58/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/transport/45-1/33/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/human-resources/45-1/58/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/house-affairs/45-1/50/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "PROC heard from the Chief Electoral Officer and the Commissioner of Canada Elections on foreign interference, including deepfakes, AI platforms and AI agents that could breach election law.",
+    "short": ""
+  },
+  "cttee:/committees/government-operations/45-1/61/": {
+    "material": true,
+    "kind": "Committee testimony",
+    "importance": 3,
+    "summary": "The Parliamentary Budget Officer told OGGO that Canada is good at getting people to start apprenticeships but much less good at getting them to finish, and pointed to calls for completion targets in major project agreements.",
+    "short": "PBO warns apprenticeship completion is the weak point in meeting trades targets."
+  },
+  "cttee:/committees/finance/45-1/62/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Finance committee's fraud study heard from ControlAI and others on agentic AI attacks, AI-driven scams and the push toward artificial superintelligence.",
+    "short": ""
+  },
+  "cttee:/committees/environment/45-1/58/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/immigration/45-1/49/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/canadian-heritage/45-1/56/": {
+    "material": true,
+    "kind": "Bill in committee",
+    "importance": 2,
+    "summary": "CHPC heard witnesses on Bill C-34, including support for extending its safety duties to AI chatbots and concerns about pornographic deepfakes.",
+    "short": ""
+  },
+  "cttee:/committees/veterans-affairs/45-1/50/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Veterans Affairs committee heard that military training does not always meet civilian certification, including the Red Seal standard, and that alignment should be made easier.",
+    "short": ""
+  },
+  "cttee:/committees/national-defence/45-1/54/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/natural-resources/45-1/56/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/public-accounts/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/health/45-1/47/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/ethics/45-1/62/": {
+    "material": true,
+    "kind": "Committee testimony",
+    "importance": 3,
+    "summary": "Air Canada, Ticketmaster, Amazon, Walmart and the Retail Council of Canada appeared before ETHI's study of AI in algorithmic pricing; Ticketmaster said it does not offer automated surge pricing tools.",
+    "short": "Air Canada, Ticketmaster, Amazon and Walmart testify at ETHI's algorithmic pricing study."
+  },
+  "cttee:/committees/status-of-women/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/foreign-affairs/45-1/53/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/national-defence/45-1/55/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/international-human-rights/45-1/29/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/public-safety/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/science-and-research/45-1/52/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Science and Research committee heard that AI is changing the threat to Canadian intellectual property and technological sovereignty.",
+    "short": ""
+  },
+  "cttee:/committees/industry-and-technology/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/indigenous-affairs/45-1/50/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/human-resources/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/house-affairs/45-1/51/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "PROC's foreign interference study heard that generative AI has lowered the barrier to interference, including through coordinated 'AI swarms' of agents.",
+    "short": ""
+  },
+  "cttee:/committees/government-operations/45-1/62/": {
+    "material": true,
+    "kind": "Government announcement",
+    "importance": 3,
+    "summary": "Treasury Board officials told OGGO that Supplementary Estimates (B) include $631.6 million toward recruiting, training and hiring up to 100,000 Red Seal trade workers over five years.",
+    "short": "Supplementary estimates seek $631.6M for Red Seal trades recruitment and training."
+  },
+  "cttee:/committees/finance/45-1/63/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Finance committee's fraud study heard from banks, security experts and researchers on AI impersonation, deepfake scams and AI agents that act on consumers' accounts.",
+    "short": ""
+  },
+  "cttee:/committees/canadian-heritage/45-1/57/": {
+    "material": true,
+    "kind": "Bill in committee",
+    "importance": 3,
+    "summary": "Ministers Marc Miller and Gary Anandasangaree appeared before CHPC on Bill C-34, followed by legal and technical experts; discussion covered age-appropriate safeguards for AI chatbots.",
+    "short": "Culture and public safety ministers defend Bill C-34, which covers AI chatbots, at committee."
+  },
+  "cttee:/committees/national-defence/45-1/56/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/natural-resources/45-1/57/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/official-languages/45-1/54/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 3,
+    "summary": "The Commissioner of Official Languages told LANG that 412 AI systems have been identified across 43 federal institutions, and that the public service AI strategy must reflect both official languages.",
+    "short": "Official Languages Commissioner: 412 AI systems in use across 43 federal institutions."
+  },
+  "cttee:/committees/health/45-1/48/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/status-of-women/45-1/60/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/industry-and-technology/45-1/60/": {
+    "material": true,
+    "kind": "Minister testimony",
+    "importance": 4,
+    "summary": "AI Minister Evan Solomon told INDU the government added $700 million to the AI compute access fund, bringing it to $1 billion, is putting $50 million into the Canadian AI Safety Institute, and aims to create 90,000 AI-related paid placements by 2031.",
+    "short": "AI minister details $1B compute fund, $50M for AI safety and 90,000 placements by 2031."
+  },
+  "cttee:/committees/human-resources/45-1/60/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/house-affairs/45-1/52/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "PROC's foreign interference study heard calls for more oversight across the AI supply chain, including model developers and chatbot deployers.",
+    "short": ""
+  },
+  "cttee:/committees/justice/45-1/50/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/finance/45-1/64/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Finance committee's fraud study heard that criminals are using AI to clone voices, fake videos and automate cyber-attacks; Telus described using AI to block fraud.",
+    "short": ""
+  },
+  "cttee:/committees/environment/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/immigration/45-1/51/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/canadian-heritage/45-1/58/": {
+    "material": true,
+    "kind": "Bill in committee",
+    "importance": 2,
+    "summary": "CHPC heard witnesses on Bill C-34, including Baroness Beeban Kidron and the Open Rights Group, on age checks, algorithmic amplification and the limits of regulating AI.",
+    "short": ""
+  },
+  "cttee:/committees/international-trade/45-1/58/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/veterans-affairs/45-1/52/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/natural-resources/45-1/58/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/official-languages/45-1/55/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "LANG's study of AI and official languages heard concerns that English-heavy training data marginalizes French, alongside views that AI can help people learn languages.",
+    "short": ""
+  },
+  "cttee:/committees/status-of-women/45-1/61/": {
+    "material": true,
+    "kind": "Minister testimony",
+    "importance": 4,
+    "summary": "AI Minister Evan Solomon appeared on FEWO's study of AI and women, citing a free 90-minute AI literacy course for all Canadians due later in December and 90,000 planned AI-related job placements for young people.",
+    "short": "AI minister at FEWO: free AI literacy course for all Canadians due later in December."
+  },
+  "cttee:/committees/ethics/45-1/64/": {
+    "material": true,
+    "kind": "Committee business",
+    "importance": 3,
+    "summary": "At ETHI, a Conservative motion to study possible conflicts of interest in the $1.6-billion Cohere investment was not voted on before the committee moved in camera (5–4). The chair also outlined a Privacy Act review of up to eight meetings.",
+    "short": "ETHI: Cohere conflict motion stalls; Privacy Act review of up to eight meetings on the agenda."
+  },
+  "cttee:/committees/foreign-affairs/45-1/55/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/national-defence/45-1/57/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/human-resources/45-1/61/": {
+    "material": true,
+    "kind": "Minister testimony",
+    "importance": 4,
+    "summary": "Jobs Minister Patty Hajdu told HUMA the government will invest $631.6 million in skilled trades recruitment and support, and that talks with Quebec are under way on its share of the training funding.",
+    "short": "Hajdu defends $631.6M for skilled trades and says talks with Quebec are under way."
+  },
+  "cttee:/committees/government-operations/45-1/64/": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "At OGGO, Shared Services Canada was questioned on sole-source contracts with AI company Cohere and on building sovereign cloud capacity.",
+    "short": ""
+  },
+  "cttee:/committees/immigration/45-1/52/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/canadian-heritage/45-1/59/": {
+    "material": true,
+    "kind": "Bill in committee",
+    "importance": 2,
+    "summary": "CHPC heard the Privacy Commissioner, Australia's eSafety Commissioner and others on Bill C-34, including age assurance and youth use of AI chatbots.",
+    "short": ""
+  },
+  "cttee:/committees/international-trade/45-1/59/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/transport/45-1/35/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/government-operations/45-1/65/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "cttee:/committees/industry-and-technology/45-1/61/": {
+    "material": true,
+    "kind": "Committee testimony",
+    "importance": 2,
+    "summary": "ISED officials told INDU that the Mitacs program for 10,000 AI placements has launched and that advanced manufacturing will get a specific call under the AI compute access fund.",
+    "short": ""
+  },
+  "notice:/committees/industry-and-technology/45-1/60/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "notice:/committees/science-and-research/45-1/53/": {
+    "material": true,
+    "kind": "Committee report",
+    "importance": 3,
+    "summary": "The Science and Research committee was scheduled to consider a draft report on artificial intelligence in camera on December 3.",
+    "short": "Science and Research committee reaches the draft-report stage on AI."
+  },
+  "notice:/committees/official-languages/45-1/55/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "notice:/committees/status-of-women/45-1/61/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "notice:/committees/ethics/45-1/64/": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/1/Government OrdersBudget 2026 Implementation Act, No. 1": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/1/Oral QuestionsEthics": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/1/Oral QuestionsPublic Services and Procurement": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/2/Government OrdersBuilding Canada Strong Act": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/2/Oral QuestionsLabour": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/2/Oral QuestionsPublic Services and Procurement": {
+    "material": true,
+    "kind": "Opposition",
+    "importance": 3,
+    "summary": "In Question Period, a Conservative MP alleged a conflict of interest in the $1.6-billion Cohere investment, noting the Invest in Canada chair is a partner at an early Cohere investor; the AI minister defended the national AI strategy.",
+    "short": "Opposition alleges conflict of interest in the $1.6B Cohere investment."
+  },
+  "house:/debates/2026/12/3/Adjournment ProceedingsDigital Services": {
+    "material": true,
+    "kind": "Government announcement",
+    "importance": 3,
+    "summary": "A parliamentary secretary told the House that, as part of the $1.6-billion investment, Cohere has committed to creating 1,000 jobs and investing $1.7 billion in Canada by 2030.",
+    "short": "Government says Cohere committed to 1,000 jobs and $1.7B in Canada by 2030."
+  },
+  "house:/debates/2026/12/3/Government OrdersBan on Importing Goods Made with Forced Labour Act": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/3/Government OrdersBudget 2026 Implementation Act, No. 1": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/3/Oral QuestionsPrivacy": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/3/Oral QuestionsForeign Affairs": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/3/Oral QuestionsHousing": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/3/Statements by MembersTechnology and Defence Companies in Ottawa": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/2/Government OrdersBudget 2026 Implementation Act, No. 1": {
+    "material": true,
+    "kind": "Budget",
+    "importance": 3,
+    "summary": "During C-43 debate, a Liberal MP said the bill would extend EI support for eligible apprentices in technical training from 14 to 18 weeks.",
+    "short": "C-43 would extend EI for eligible apprentices in training from 14 to 18 weeks."
+  },
+  "house:/debates/2026/12/4/Routine ProceedingsPetitions": {
+    "material": true,
+    "kind": "Petition",
+    "importance": 2,
+    "summary": "A petition from Sunshine Coast residents calls for an end to subsidies and fast-tracked permits for AI data centres, and for a public impact study.",
+    "short": ""
+  },
+  "house:/debates/2026/12/4/Oral QuestionsNational Defence": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Adjournment ProceedingsDigital Services": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Government OrdersStrengthening Canada's Defence Sector Act": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Routine ProceedingsPetitions": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Oral QuestionsEthics": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Oral QuestionsEmployment": {
+    "material": true,
+    "kind": "Government announcement",
+    "importance": 4,
+    "summary": "The government told the House it received over 18,000 applications for the $5,000 Red Seal completion bonus in the first 10 days.",
+    "short": "Over 18,000 applications for the $5,000 Red Seal bonus in its first 10 days."
+  },
+  "house:/debates/2026/12/7/Statements by MembersPublic Services and Procurement": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/7/Statements by MembersYu Yang Tian": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/8/Adjournment ProceedingsHealth": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/8/Government OrdersBusiness of Supply": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/8/Oral QuestionsJustice": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/8/Statements by MembersPublic Services and Procurement": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/9/Adjournment ProceedingsGovernment Priorities": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/9/Routine ProceedingsMotions for Papers": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "house:/debates/2026/12/9/Routine ProceedingsPetitions": {
+    "material": true,
+    "kind": "Petition",
+    "importance": 2,
+    "summary": "A petition presented by Elizabeth May asks the House to study AI's effects on jobs, the environment and data centre growth before embracing the AI for All strategy.",
+    "short": ""
+  },
+  "house:/debates/2026/12/9/Routine ProceedingsSovereignty, Cybersecurity and AI": {
+    "material": true,
+    "kind": "Government announcement",
+    "importance": 5,
+    "summary": "Prime Minister Carney made a statement on cyber and AI threats, proposing an international council on technology stability modelled on the Financial Stability Board and reaffirming a planned $1.6-billion investment in Cohere.",
+    "short": "PM proposes an international council on technology stability to manage AI risks."
+  },
+  "house:/debates/2026/12/9/Oral QuestionsCommittees of the House": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/agfo/52ev-57993-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/secd/34ev-57991-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/nffn/68ev-58005-e": {
+    "material": true,
+    "kind": "Committee testimony",
+    "importance": 3,
+    "summary": "An ESDC assistant deputy minister told Senate National Finance that about 32% of apprentices complete within six years, and set out how Team Canada Strong aims to address it.",
+    "short": "ESDC: only about 32% of apprentices finish within six years."
+  },
+  "sen-cttee:/en/content/sen/committee/451/aefa/52ev-58000-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/lcjc/64ev-58002-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/soci/60ev-58003-e": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Senate Social Affairs AI study heard about AI in education and health, and unions' calls for Canada Labour Code changes on workplace AI.",
+    "short": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/cscf/07ev-57999-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/secd/35ev-58014-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/soci/61ev-58012-e": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Senate Social Affairs AI study heard that AI in hiring should be regulated as high risk, with independent audits and a right to know when AI is used.",
+    "short": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/ridr/32ev-58016-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/cscf/09ev-58015-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/appa/51ev-58018-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/nffn/69ev-58019-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/nffn/70ev-58034-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/secd/36ev-58028-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/aefa/55ev-58040-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/soci/63ev-58043-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/enev/56ev-58038-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/ridr/33ev-58046-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/cscf/10ev-58044-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/cscf/11ev-58053-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/soci/65ev-58068-e": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Senate Social Affairs AI study heard about human-centred AI, job-loss concerns and an International Labour Organisation proposal to rebalance taxation between labour and capital.",
+    "short": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/enev/57ev-58063-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-cttee:/en/content/sen/committee/451/secd/38ev-58072-e": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-notice:711904": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "sen-notice:713025": {
+    "material": true,
+    "kind": "Committee study",
+    "importance": 2,
+    "summary": "The Senate Social Affairs AI study was scheduled to hear on December 9 from witnesses including the Public Service Alliance of Canada, the Canadian Robotics Council and SickKids.",
+    "short": ""
+  },
+  "sen-notice:713092": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:108:22": {
+    "material": true,
+    "kind": "Committee report",
+    "importance": 3,
+    "summary": "The Senate Human Rights Committee tabled its report, Artificial Intelligence and Human Rights: Navigating the Risks and Opportunities of AI.",
+    "short": "Senate Human Rights Committee tables its AI and human rights report."
+  },
+  "senate:108:58": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:108:78": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:109:43": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:19": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:38": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:45": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:54": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:57": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:110:72": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:111:80": {
+    "material": true,
+    "kind": "Senate motion",
+    "importance": 4,
+    "summary": "The Senate adopted the Human Rights Committee's AI report and asked for a detailed government response, led by the AI minister.",
+    "short": "Senate adopts AI and human rights report and requests a government response."
+  },
+  "senate:111:90": {
+    "material": true,
+    "kind": "Senate inquiry",
+    "importance": 2,
+    "summary": "In debate on an inquiry into safe AI development, Senator Petitclerc argued for a precautionary approach and more consistent rules on AI-generated content.",
+    "short": ""
+  },
+  "senate:111:94": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:113:26": {
+    "material": true,
+    "kind": "Senate Question Period",
+    "importance": 2,
+    "summary": "Minister Hajdu answered Senate questions on youth and apprenticeships under Bill C-39, the $8-billion Team Canada Strong plan and mental health in the trades.",
+    "short": ""
+  },
+  "senate:113:52": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:113:54": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:114:11": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:114:18": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:114:24": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "senate:115:29": {
+    "material": true,
+    "kind": "Bill stage",
+    "importance": 4,
+    "summary": "At third reading debate on Bill C-39, the Senate sponsor reported a committee observation that project labour agreements create pathways into the skilled trades and that the government should require them for designated major projects.",
+    "short": "Senate committee on C-39 urges project labour agreements to open trades pathways."
+  },
+  "senate:116:14": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 0,
+    "summary": ""
+  },
+  "bill:C-39:ReceivedRoyalAssentDateTime": {
+    "material": true,
+    "kind": "Bill stage",
+    "importance": 5,
+    "summary": "Bill C-39, the Building Canada Strong Act, received Royal Assent on December 16.",
+    "short": "C-39 (Building Canada Strong Act) received Royal Assent Dec 16."
+  },
+  "bill:C-39:PassedSenateThirdReadingDateTime": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 1,
+    "summary": "Bill C-39 passed third reading in the Senate on December 16, the same day it received Royal Assent.",
+    "short": ""
+  },
+  "bill:C-39:PassedSenateSecondReadingDateTime": {
+    "material": true,
+    "kind": "Bill stage",
+    "importance": 2,
+    "summary": "Bill C-39, the Building Canada Strong Act, passed second reading in the Senate on December 10.",
+    "short": ""
+  },
+  "bill:C-39:PassedHouseThirdReadingDateTime": {
+    "material": true,
+    "kind": "Bill stage",
+    "importance": 3,
+    "summary": "Bill C-39, the Building Canada Strong Act, passed third reading in the House on December 3 and went to the Senate.",
+    "short": "C-39 (Building Canada Strong Act) passed the House Dec 3."
+  },
+  "bill:C-39:PassedSenateFirstReadingDateTime": {
+    "material": false,
+    "kind": "Passing mention",
+    "importance": 1,
+    "summary": "Bill C-39 received first reading in the Senate on December 3, the same day it passed the House.",
+    "short": ""
   }
 }

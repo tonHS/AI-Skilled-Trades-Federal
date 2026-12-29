@@ -3,7 +3,7 @@
   "bill": "S-251",
   "title": "Bill S-251: An Act to establish a national strategy to end energy poverty",
   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-251",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "latest_event": null,
   "latest_event_date": "0001-01-01",
   "terms": {
@@ -19,7 +19,7 @@
   "bill": "S-252",
   "title": "Bill S-252: Stopping Internet Sexual Exploitation Act (the Protect Act)",
   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-252",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "latest_event": null,
   "latest_event_date": "0001-01-01",
   "terms": {
@@ -100,10 +100,22 @@
   "sponsor": ""
  },
  {
+  "bill": "C-39",
+  "title": "Bill C-39: Building Canada Strong Act",
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+  "status": "Royal assent received",
+  "latest_event": null,
+  "latest_event_date": "0001-01-01",
+  "terms": {},
+  "in_title": false,
+  "government_bill": false,
+  "sponsor": ""
+ },
+ {
   "bill": "C-43",
   "title": "Bill C-43: Budget 2026 Implementation Act, No. 1",
   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
-  "status": "At second reading in the House of Commons",
+  "status": "At consideration in committee in the House of Commons",
   "latest_event": null,
   "latest_event_date": "0001-01-01",
   "terms": {
