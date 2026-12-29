@@ -12,6 +12,7 @@ import datetime as dt, json, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 D = lambda f: os.path.join(ROOT, "data", f)
+WEEKS_SHOWN = 4   # the page shows this many weeks; older items stay in data/
 
 
 def load(f, default):
@@ -59,6 +60,10 @@ for r in load("regs_extra.json", []):
     r.setdefault("excerpt", ""); r.setdefault("new", False); r.setdefault("kind", "")
     items.append(r)
 items.sort(key=lambda x: (x["date"], x["source"]), reverse=True)
+
+# Show only recent items. Regulations on watch stay, whatever their date, as bills do.
+cutoff = (dt.date.today() - dt.timedelta(weeks=WEEKS_SHOWN)).isoformat()
+items = [i for i in items if i["date"] >= cutoff or i["reg"]]
 
 payload = {"updated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "items": items,
            "bills": [b for b in bills if b["watch"]]}

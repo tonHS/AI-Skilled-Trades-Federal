@@ -18,6 +18,8 @@ When Kate asks to "refresh the federal tracker" (or similar), follow the routine
 - `data/regs_extra.json` (optional) — regulatory items found outside the Gazette, added by hand.
 - `template.html` — page design and rendering code. Do not edit for routine updates.
 - `build.py` — writes `index.html` (GitHub Pages) and `tracker.html` (claude.ai artifact) from the data.
+  The page shows the last 4 weeks (`WEEKS_SHOWN`), plus all bills and regulations on watch; older
+  items stay in `data/`.
 - `.nojekyll` — keeps GitHub Pages from processing the site. Leave it.
 - `tools/` — one-off triage scripts from the first build, kept as a record.
 - `cache/` — downloaded pages; not committed (see `.gitignore`).
